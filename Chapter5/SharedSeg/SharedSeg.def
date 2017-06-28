@@ -1,0 +1,2 @@
+SECTIONS
+    .Shared READ WRITE SHARED

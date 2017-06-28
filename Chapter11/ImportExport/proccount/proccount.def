@@ -1,0 +1,9 @@
+
+LIBRARY proccount
+
+EXPORTS
+    glAttachedProcessCount      DATA
+    GetAttachedProcessCount
+
+SECTIONS
+    .Shared READ WRITE SHARED

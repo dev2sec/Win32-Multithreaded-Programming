@@ -1,0 +1,51 @@
+//
+// FILE: Animator.rc
+//
+// Copyright (c) 1997 by Aaron Michael Cohen and Mike Woodring
+//
+/////////////////////////////////////////////////////////////////////////////
+#include <afxwin.h>
+#include "resource.h"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+IDD_ANIMATORDEMO DIALOGEX 0, 0, 197, 132
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Animator Demo"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "Start ",IDOK,4,113,50,14
+    PUSHBUTTON      "Stop ",IDCANCEL,57,113,50,14
+    CONTROL         "",IDC_ANIMATION,"Static",SS_BLACKFRAME,6,8,56,48,
+                    WS_EX_DLGMODALFRAME | WS_EX_CLIENTEDGE
+    CONTROL         "Loop ",IDC_LOOP,"Button",BS_AUTORADIOBUTTON,122,14,34,
+                    10
+    CONTROL         "Oscillate ",IDC_OSCILLATE,"Button",BS_AUTORADIOBUTTON,
+                    122,27,45,10
+    GROUPBOX        "Repeat Pattern",IDC_STATIC,117,4,74,37,WS_GROUP
+    CONTROL         "5 frames/sec ",IDC_5FPS,"Button",BS_AUTORADIOBUTTON,122,
+                    53,59,10
+    CONTROL         "20 frames/sec ",IDC_20FPS,"Button",BS_AUTORADIOBUTTON,
+                    122,66,63,10
+    GROUPBOX        "Speed",IDC_STATIC,117,43,74,37,WS_GROUP
+    CONTROL         "Opaque ",IDC_OPAQUE,"Button",BS_AUTORADIOBUTTON,122,95,
+                    43,10
+    CONTROL         "Transparent ",IDC_TRANSPARENT,"Button",
+                    BS_AUTORADIOBUTTON,122,110,56,10
+    GROUPBOX        "Blit Style",IDC_STATIC,117,83,74,43,WS_GROUP
+END
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+IDI_ANIMATORDEMO        ICON    DISCARDABLE     "animator.ico"
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+

@@ -1,0 +1,27 @@
+#include <afxres.h>
+#include "resource.h"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+IDD_MULTTIMER_DLG DIALOG DISCARDABLE  0, 0, 169, 86
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "MultTimer"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "Start Timer",IDOK,31,61,50,14
+    EDITTEXT        IDC_SECONDS,108,43,25,12,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Count down seconds:",IDC_STATIC,36,45,70,8
+    GROUPBOX        "",IDC_STATIC,21,35,132,44
+    GROUPBOX        "",IDC_STATIC,21,2,132,35
+    DEFPUSHBUTTON   "Create Child",IDCANCEL,89,61,50,14
+END
+/////////////////////////////////////////////////////////////////////////////
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+IDI_MULTTIMER           ICON    DISCARDABLE     "MultTimer2.ico"
+/////////////////////////////////////////////////////////////////////////////
